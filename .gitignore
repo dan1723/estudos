@@ -1,0 +1,8 @@
+# Bibliotecas baixadas pelo npm (a lista fica no package.json)
+node_modules/
+
+# Senhas e chaves secretas
+.env
+
+# PDFs gerados a partir dos .md
+*.pdf
