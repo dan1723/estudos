@@ -23,8 +23,8 @@
 |---|---|---|
 | RN01 | Desmarcar com menos de 2 horas conta como "em cima da hora" | 4 |
 | RN02 | Depois de cada serviço, a agenda reserva 10 minutos para a limpeza | 8 |
-| RN03 | Custa no máximo R$ 50 por mês, sem taxa extra, e pode ser cancelado quando ele quiser | 11 |
-| RN04 | O barbeiro continua conectado no celular dele, sem digitar a senha toda vez que abrir | 5 |
+| RN03 | O último serviço precisa terminar até a hora de fechar ou da pausa. A limpeza é feita depois | 11 |
+| RN04 | 3 faltas são o limite, o barbeiro decide se bloqueia, e o cliente não pode saber que foi bloqueado | 5 |
 | RN05 | O cliente vê somente os próprios horários e os horários livres. Nunca vê o nome, o telefone ou o horário de outro cliente | 13 | 
 | RN06 | 10 cortes dão um brinde para o cliente, porém não deve ser contado falta ou desistência | 16 | 
 | RN07 | Nos dias de sexta das 08h30 às 10h00 ninguem marca pelo aplicativo e nos dias de sábado das 08h00 às 09h30 também | 18 |
@@ -36,13 +36,14 @@
 |---|---|---|
 | RNF01 | No 4G, a tela inicial abre em até 5 segundos (a confirmar) | 14 |
 | RNF02 | O aplicativo precisar funcionar em aparelhos celulares e os botões precisam ter 44px | 14 |
-| RNF03 | O aplicativo pode custar no maximo 50 reais por mês e não pode ter contrato | 15 |
-| RNF04 | O barbeiro não quer ficar digitando toda hora no aplicativo, ele deve ser fácil de usar | 13 | 
+| RNF03 | Custa no máximo R$ 50 por mês, sem taxa extra, e pode ser cancelado quando ele quiser | 15 |
+| RNF04 | O barbeiro continua conectado no celular dele, sem digitar a senha toda vez que abrir | 13 | 
 
 
 ## Em aberto
 - Desmarcar em cima da hora soma no limite de 3 faltas, ou não?
 - Qual brinde ele prentende dar para os seus clientes?
-- Quando ele predente contratar um ajudante? 
+- Quando ele pretende contratar um ajudante? 
 - Como proteger os telefones dos clientes, se alguém pegar o celular dele.
 - Qual mensagem deve aparecer para o cliente que for bloqueado.
+- A regra das 2 horas vale para o sábado também? 
